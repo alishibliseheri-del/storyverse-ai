@@ -36,3 +36,12 @@ h2{margin:34px 0 14px;font-size:26px}
 footer{border-top:1px solid #f0dfc2;padding:24px 16px;text-align:center;color:#8a6d4b}
 footer a{margin:0 8px;font-weight:600}
 table{width:100%;border-collapse:collapse;background:#fff}td,th{border:1px solid #f0dfc2;padding:10px;text-align:left}
+.flabel{display:block;font-weight:800;margin:18px 0 8px}
+.flabel:first-child{margin-top:0}
+textarea.search{resize:vertical;font-family:inherit}
+.bigbtn{display:block;width:100%;margin-top:22px;background:linear-gradient(135deg,#7b2d8b,#e86a17);color:#fff;border:0;padding:16px;border-radius:999px;font-size:17px;font-weight:900;cursor:pointer}
+.toolout{margin-top:16px}
+.toolhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.toolhead h3{margin:0}
+.copybtn{background:#7b2d8b;color:#fff;border:0;padding:9px 18px;border-radius:999px;font-weight:800;cursor:pointer;white-space:nowrap}
+.toolout pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:15px;background:#fff8ee;border:1px solid #f0dfc2;border-radius:12px;padding:14px;margin:12px 0 0}

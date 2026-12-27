@@ -10,7 +10,7 @@ export default async function Home(){
       <h1>Stories for everyone 📖</h1>
       <p>Original short stories in Bangla &amp; English — for kids, family, mystery lovers and dreamers.</p>
       <p>বাংলা ও ইংরেজিতে ছোট ছোট মজার গল্প, সবার জন্য।</p>
-      <Link className="btn" href="/stories">Start reading →</Link>
+      <Link className="btn" href="/stories">Start reading →</Link> <Link className="btn" href="/tools">🎬 Free video tools</Link>
     </section>
     {source!=="supabase" && <div className="notice">Preview mode: showing the {stories.length} stories saved in this code. When the Supabase key is added in Vercel, stories will load live from the owner's database.</div>}
     <h2>Categories</h2>
