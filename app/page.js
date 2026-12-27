@@ -8,6 +8,7 @@ export default async function Home(){
   return <>
     <section className="hero">
       <h1>Stories for everyone 📖</h1>
+      <p className="storycount">📚 {stories.length} stories • {stories.length}টি গল্প</p>
       <p>Original short stories in Bangla &amp; English — for kids, family, mystery lovers and dreamers.</p>
       <p>বাংলা ও ইংরেজিতে ছোট ছোট মজার গল্প, সবার জন্য।</p>
       <Link className="btn" href="/stories">Start reading →</Link> <Link className="btn" href="/tools">🎬 Free video tools</Link>
