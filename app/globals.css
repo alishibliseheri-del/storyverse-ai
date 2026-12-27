@@ -52,3 +52,35 @@ textarea.search{resize:vertical;font-family:inherit}
 .serial{position:absolute;top:10px;left:10px;background:#7b2d8b;color:#fff;font-weight:900;font-size:20px;min-width:42px;height:42px;line-height:42px;border-radius:999px;padding:0 10px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
 .prevnext{display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap}
 .pnbtn{background:#e86a17;color:#fff;font-weight:800;padding:12px 20px;border-radius:999px}
+
+/* --- Beautiful serial numbers, category sections, clean grid (2026-12-27) --- */
+.bigcount{font-size:18px;color:#7b2d8b;margin:16px 0 4px}
+.catchip{display:inline-flex;align-items:center;gap:7px}
+.chipcount{background:var(--c1,#7b2d8b);color:#fff;font-size:12px;font-weight:900;min-width:24px;height:24px;line-height:24px;text-align:center;border-radius:999px;padding:0 7px}
+.chip.on .chipcount{background:#fff;color:#e86a17}
+.catsection{margin-top:30px}
+.cathead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 8px 20px rgba(0,0,0,.14)}
+.cathead h3{margin:0;font-size:24px;line-height:1.2}
+.caticon{font-size:30px;background:rgba(255,255,255,.22);width:52px;height:52px;line-height:52px;text-align:center;border-radius:16px}
+.catcount{background:#fff;color:var(--c1);font-weight:900;font-size:15px;padding:5px 14px;border-radius:999px}
+.catrange{font-weight:800;opacity:.95}
+.storygrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:16px;align-items:stretch}
+.storycard{padding:0;overflow:hidden;display:flex;flex-direction:column;border:2px solid #f0dfc2}
+.storycard:hover{border-color:var(--c1);box-shadow:0 14px 28px rgba(0,0,0,.13)}
+.storycover{position:relative;border-radius:0;padding:30px 16px 26px;background:linear-gradient(135deg,var(--c1),var(--c2));overflow:hidden}
+.covericon{position:relative;z-index:1;font-size:56px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+.bignum{position:absolute;right:6px;bottom:-26px;font-size:110px;font-weight:900;line-height:1;color:rgba(255,255,255,.28);letter-spacing:-4px}
+.serialbadge{position:absolute;top:12px;left:12px;z-index:2;background:#fff;color:var(--c1);font-size:30px;font-weight:900;min-width:58px;height:58px;line-height:54px;text-align:center;border:4px solid var(--c1);border-radius:999px;padding:0 10px;box-shadow:0 6px 16px rgba(0,0,0,.28)}
+.cardbody{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.storytag{align-self:flex-start;margin-top:0;background:color-mix(in srgb,var(--c1) 14%,#fff);color:var(--c1);font-size:13px;padding:4px 12px}
+.cardbody h3{font-size:20px}
+.cardbody p{flex:1}
+.cardbody .read{color:var(--c1);font-size:16px}
+.cat small{display:inline-block;margin-top:6px;background:#fff1de;color:#b34d00;font-weight:900;padding:2px 12px;border-radius:999px}
+@media (max-width:560px){
+  .storygrid{grid-template-columns:1fr 1fr;gap:12px}
+  .serialbadge{font-size:24px;min-width:50px;height:50px;line-height:46px;border-width:3px}
+  .covericon{font-size:42px}.bignum{font-size:84px;bottom:-20px}
+  .cardbody{padding:12px}.cardbody h3{font-size:17px}.cardbody p{display:none}
+  .cathead h3{font-size:20px}.caticon{width:44px;height:44px;line-height:44px;font-size:24px}
+}
