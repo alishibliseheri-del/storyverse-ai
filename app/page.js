@@ -18,7 +18,7 @@ export default async function Home(){
     <div className="cats">{CATEGORIES.map(c=>(
       <Link key={c} href={`/stories?category=${c}`} className="cat"><b>{ICONS[c]}</b>{c}<br/><small>{stories.filter(s=>s.category===c).length} stories</small></Link>))}
     </div>
-    <h2>Latest stories</h2>
+    <h2>সিরিয়াল অনুযায়ী গল্প · Stories 1, 2, 3…</h2>
     <StoryBrowser stories={stories} />
   </>;
 }

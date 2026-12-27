@@ -47,3 +47,8 @@ textarea.search{resize:vertical;font-family:inherit}
 .toolout pre{white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:15px;background:#fff8ee;border:1px solid #f0dfc2;border-radius:12px;padding:14px;margin:12px 0 0}
 
 .storycount{display:inline-block;background:#fff;color:#7b2d8b;font-weight:900;font-size:20px;padding:8px 20px;border-radius:999px;margin:10px auto!important;opacity:1!important}
+
+.cover{position:relative}
+.serial{position:absolute;top:10px;left:10px;background:#7b2d8b;color:#fff;font-weight:900;font-size:20px;min-width:42px;height:42px;line-height:42px;border-radius:999px;padding:0 10px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.prevnext{display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap}
+.pnbtn{background:#e86a17;color:#fff;font-weight:800;padding:12px 20px;border-radius:999px}
