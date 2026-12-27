@@ -23,11 +23,11 @@ export default function StoryBrowser({stories, showSearch=true, initialCat="All"
     </div>}
     <p className="count">{list.length} {list.length===1?"story":"stories"}</p>
     {list.length===0 ? <div className="empty">No story found. Try another word. / কোনো গল্প পাওয়া যায়নি।</div> :
-    <div className="grid">{list.map(s=>(
+    <div className="grid">{list.map((s,i)=>(
       <Link key={s.slug} href={`/stories/${s.slug}`} className="card">
-        <div className="cover">{ICONS[s.category]||"📖"}</div>
-        <span className="tag">{s.category} · {s.language==="bn"?"বাংলা":"English"}</span>
-        <h3>{s.title_bn||s.title_en}</h3>
+        <div className="cover"><span className="serial">{s.serial ?? i+1}</span>{ICONS[s.category]||"📖"}</div>
+        <span className="tag">গল্প {s.serial ?? i+1} · {s.category} · {s.language==="bn"?"বাংলা":"English"}</span>
+        <h3>{s.serial ?? i+1}. {s.title_bn||s.title_en}</h3>
         <p>{(s.body_bn||s.body_en||"").replace(/\s+/g," ").slice(0,130)}…</p>
         <span className="read">Read story →</span>
       </Link>))}</div>}
